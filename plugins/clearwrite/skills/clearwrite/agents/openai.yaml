@@ -1,0 +1,5 @@
+interface:
+  display_name: "ClearWrite"
+  short_description: "让复杂文字精简、直白、自洽，并保留必要事实"
+  default_prompt: "Use $clearwrite to revise this text so its conclusion is immediate, its language is plain, and every section closes its own logic."
+  brand_color: "#176B5B"
